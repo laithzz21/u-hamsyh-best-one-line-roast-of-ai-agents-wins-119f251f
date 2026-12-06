@@ -1,0 +1,1 @@
+An AI agent is a cron job in a blazer, spawning twelve subagents to hold a standup about sending one email it still gets wrong.
